@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Settings</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .logo-container {
+            text-align: center;
+            margin-bottom: 12px;
+        }
+        .logo-container img {
+            width: 64px;
+            height: 64px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="popup-container">
+        <!-- Картинка по центру -->
+        <div class="logo-container">
+            <img src="твоя-картинка.png" alt="Logo">
+        </div>
+        
+        <div class="header">
+            <h1>🌙 Dark Mode</h1>
+            <span class="version">v1.0.0</span>
+        </div>
+        
+        <!-- Главный переключатель -->
+        <div class="toggle-section">
+            <label class="switch">
+                <input type="checkbox" id="darkModeToggle">
+                <span class="slider round"></span>
+            </label>
+            <span class="toggle-label" id="toggleLabel">Выключено</span>
+        </div>
+        
+        <!-- Настройки -->
+        <div class="settings-section" id="settingsSection">
+            <div class="slider-container">
+                <label for="brightness">Яркость: <span id="brightnessValue">100</span>%</label>
+                <input type="range" id="brightness" min="30" max="150" value="100" step="5">
+            </div>
+            
+            <div class="slider-container">
+                <label for="contrast">Контраст: <span id="contrastValue">100</span>%</label>
+                <input type="range" id="contrast" min="50" max="200" value="100" step="5">
+            </div>
+        </div>
+        
+        <!-- Кнопки -->
+        <div class="button-section">
+            <button class="btn btn-primary" id="applyBtn">Применить</button>
+            <button class="btn btn-secondary" id="resetBtn">Сбросить</button>
+        </div>
+        
+        <div class="footer">
+            <p>Активно на: <span id="currentSite">текущем сайте</span></p>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
